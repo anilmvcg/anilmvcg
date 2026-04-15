@@ -1,7 +1,48 @@
+```markdown
+var first = 1;
+var second = 2;
+var sum = first + second;
+```
+- [x] First task
+- [x] Second task
+- [ ] Third task
+
+```javascript
+var first = 1;
+var second = 2;
+var sum = first + second;
+```
+
+
+First|Second
+-|-
+1|2
+3|4
+> This is a quoted tet
+
+
+Here is a<br />line break
+
+
 This is *italic* text
 This is also _italic_ text
 
-## Hi there 👋
+This is **bold** text
+This is also __bold__ text
+
+\_This is all \*\*plain\*\* text_
+# This is H1 text
+- First
+- Second
+- Third
+
+- First
+  - Nested
+- Second
+- Third
+- 
+![Link an image.](/learn/azure-devops/shared/media/mara.png)
+## H2 text 👋
 
 
 <!--
